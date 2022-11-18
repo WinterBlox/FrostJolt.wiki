@@ -20,16 +20,10 @@ With this function, you can confirm with the Game Jolt Servers that a given user
 If you have a prompt that lets the user input this information themselves, that's great! Otherwise, follow these instruction to find the values to pass in here:
 
 #### Username:
-On the Game Jolt Website, Click on your Profile Picture in the top right to find your Username. (The username prepended with @ is your ACTUAL username! The other one is your Display Name.)
-
-![](https://i.imgur.com/8k6cnJW.png)
+[Common Arguments >>> Game Jolt Username (username)](https://github.com/WinterBlox/FrostJolt/wiki/Common-Arguments#game-jolt-username-username)
 
 #### Game Token:
-On the Game Jolt Website, Click your Profile Picture in the top right, then go to 'Game Token'. This is where you find your Game Token. You can change it, but it's recommended to change it ONLY if it gets leaked. (If someone gets a hold of your Game Token, they can impersonate you on Game Jolt Games that you have Data Saved on, and even reset your trophy progress! [More info on Game Jolt Game Tokens](https://gamejolt.com/help/tokens))
-
-![](https://i.imgur.com/T2R2AxK.png)
-
-![](https://i.imgur.com/j4kCgMH.png)
+[Common Arguments >>> Game Jolt Game Token (user_token)](https://github.com/WinterBlox/FrostJolt/wiki/Common-Arguments#game-jolt-game-token-user_token)
 
 ### Syntax
 gj_user_authorize([username], [user_token])
