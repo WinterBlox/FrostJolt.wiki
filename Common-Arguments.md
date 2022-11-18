@@ -8,7 +8,7 @@ On the Game Jolt Website, Click on your Profile Picture in the top right to find
 
 ![](https://i.imgur.com/8k6cnJW.png)
 
-## Game Jolt Game Token ("user_token")
+## Game Jolt Game Token (user_token)
 
 On the Game Jolt Website, Click your Profile Picture in the top right, then go to 'Game Token'. This is where you find your Game Token. You can change it, but it's recommended to change it ONLY if it gets leaked. (If someone gets a hold of your Game Token, they can impersonate you on Game Jolt Games that you have Data Saved on, and even reset your trophy progress! [More info on Game Jolt Game Tokens](https://gamejolt.com/help/tokens))
 
