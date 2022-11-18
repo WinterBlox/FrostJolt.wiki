@@ -39,9 +39,7 @@ With this function, you can fetch general information about a user's profile, su
 ### Where to find the Parameters
 
 #### Username:
-On the Game Jolt Website, Click on your Profile Picture in the top right to find your Username. (The username prepended with @ is your ACTUAL username! The other one is your Display Name.)
-
-![](https://i.imgur.com/8k6cnJW.png)
+[Common Arguments >>> Game Jolt Username (username)](https://github.com/WinterBlox/FrostJolt/wiki/Common-Arguments#game-jolt-username-username)
 
 ### Syntax
 gj_user_authorize([username])
