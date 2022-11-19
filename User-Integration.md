@@ -40,6 +40,6 @@ With this function, you can fetch general information about a user's profile, su
 [Common Arguments >>> Game Jolt Username (username)](https://github.com/WinterBlox/FrostJolt/wiki/Common-Arguments#game-jolt-username-username)
 
 ### Syntax
-gj_user_authorize([username])
+gj_user_fetch([username])
 
 
