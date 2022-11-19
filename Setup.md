@@ -1,9 +1,5 @@
 # Setting up FrostJolt
 
-* **This Wiki Page is incomplete! It may be missing important information.**
-
-* **This Wiki Page Covers content located in the MAIN Branch of FrostJolt.**
-
 Setting up FrostJolt for your GameMaker Project is fairly simple. All we need to do is change some macros and add some objects, and you'll be ready
 to start using FrostJolt to spice up your game with Game Jolt's Game API!
 
