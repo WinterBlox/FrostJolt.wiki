@@ -11,8 +11,8 @@ Chances are, at some point while playing a Game Jolt Game you will have seen a p
 With this function, you can confirm with the Game Jolt Servers that a given username and token are valid. This function is invaluable as it allows you to check if accounts exist, whether credentials are correct, etc. tl;dr: it's a super useful security measure.
 
 ### Parameters/Arguments
-* username - The Game Jolt User's Username.
-* user_token - The Game Jolt User's Game Token. **THIS IS NOT THEIR ACCOUNT PASSWORD!**
+* username (String) - The Game Jolt User's Username.
+* user_token (String)- The Game Jolt User's Game Token. **THIS IS NOT THEIR ACCOUNT PASSWORD!**
 
 ### Where to find the Parameters
 If you have a prompt that lets the user input this information themselves, that's great! Otherwise, follow these instructions to find the values to pass in here:
@@ -32,7 +32,7 @@ gj_user_authorize([username], [user_token])
 With this function, you can fetch general information about a user's profile, such as their Profile Picture, Account Age, etc.
 
 ### Parameters/Arguments
-* username - The Game Jolt User's Username.
+* username (String) - The Game Jolt User's Username.
 
 ### Where to find the Parameters
 
