@@ -17,5 +17,20 @@ Trophies on Game Jolt have 4 different levels:
 
 Click on any of the trophy categories and click 'New Trophy', and fill in the fields for every trophy you plan to make. It's a good idea to have 1 trophy for each level (Bronze > Platinum).
 
+Once you have your trophies set up, go back into GameMaker. This is the fun part!
+
+## Trophy Manipulation Functions
+
+FrostJolt comes with a number of functions to help with integrating trophies:
+* gj_trophies_fetch_all - Fetches the information for every single trophy for a specific game.
+* gj_trophies_fetch_unachieved - Fetches trophies the user hasn't achieved yet.
+* gj_trophies_fetch_achieved - Fetches trophies the user has already achieved.
+* gj_trophies_fetch_specific - Fetches a specific trophy from the game's list of trophies.
+* gj_trophies_unlock - Unlocks a given trophy.
+* gj_trophies_lock - Re-locks an already unlocked trophy. Useful for resetting trophy data if necessary.
+
+### gj_trophies_fetch_all
+
+
 
 
