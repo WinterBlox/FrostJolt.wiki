@@ -5,21 +5,19 @@ to start using FrostJolt to spice up your game with Game Jolt's Game API!
 
 ## Setting the Macros
 
-To start, we need to tell FrostJolt what game it will be making calls for. To do this, go into the scr_setup script in the Setup Folder of the GJ GAME API Folder. This was automatically placed into your Scripts Folder when you imported the Local Package.
+To start, we need to tell FrostJolt what game it will be making calls for. To do this, look for the `ext_frostjolt` Extension in the FrostJolt Library Folder. This was automatically imported alongside the rest of the library when you imported the Local Package.
 
-When you get inside that script, it should contain 2 Macros:
-* **GJ_GAMEID** - Your Game ID on Game Jolt.
-* **GJ_KEY** - Your Game's Private Key.
+When you get inside that Extension, it should have a number of Extension Options.
 
-To get both of these, go to your Game Page > Manage Game > Game API > API Settings and both your Game ID and your Private Key will be sittin' pretty!
+![A picture containing multiple different inputs, checkboxes and dropdowns. The first two are listed under 'Required Configurations' as Game ID and Private Key.](https://i.imgur.com/Arn1FRa.png)
+
+All of these options control how FrostJolt will behave at runtime and how it will send and log requests and responses. For now, we only need to focus on the first two options: Game ID and Private Key. Both of these are located on your Game's Dashboard under Game API >> API Settings. (Note: All of these options have different tooltips that you can view by hovering over them with your mouse cursor.)
 
 Before we move on, It's important to know that you should NEVER give your private key to anyone! Your game's key is used to validate that API requests are coming from your game. If any third parties get ahold of it, they can send in fake requests pretending to be your game.
 
-Copy and paste your Game ID into the macro's value (replace the 0 with your Game ID), and do the same with your Private Key. (paste your key into the speech marks)
+Copy and paste your Game ID and Private Key into their respective extension options, and you should have something that looks like this:
 
-Once you've done that, you should have something that looks like this:
-
-![](https://i.imgur.com/b9NLf5s.png)
+![The same extension options as before, but the Game ID and Private Key have both been replaced. The Private Key is blurred for obvious reasons.](https://i.imgur.com/qZ6Zj8I.png)
 
 ## Finishing Touches
 
@@ -40,7 +38,9 @@ Congratulations! You have successfully set up FrostJolt with your GameMaker Proj
 check this DS List.
 
 2. Remember that DS Lists are Dynamic Resources, so they do NOT destroy themselves at the end of a room or game session. Luckily, FrostJolt comes with a function to
-destroy all Data Structures that it uses. "fj_deinitialize". Run this in the Game End event.
+destroy all Data Structures that it uses. "fj_deinitialize". Run this in the Game End event. This is automatically run at the end of the game for you by the Extension, but for some platforms it may not work as you expect. In this case, you should run this function in the Game End event if you are affected by this issue. See the following from the GameMaker Manual:
+
+> IMPORTANT! All platforms support the Init function call, but not all platforms will perform the Final function call. This is because certain platforms will simply close the app without giving any notice or time for this function to be called. The platforms mostly affected by this are iOS, Android, HTML5, PlayStation and Xbox.
 
 3. Keep in mind that running fj_deinitialize will destroy the backlog, essentially erasing all of your saved responses! Make sure there's nothing you need for another
 session in that backlog before running this function.
@@ -50,4 +50,4 @@ session in that backlog before running this function.
 5. The response will be spat into the Output Console of GameMaker, and stored in different variables. If you have a custom in-game Developer Console, you can alter
 the code to make it log the response in there too!
 
-6. Lastly, do not spam the API with requests! The API may choose to kick you out of it temporarily or block you from sending requests entirely.
+6. Lastly, do not spam the API with requests! It may choose to kick you out of it temporarily or block you from sending requests entirely.
