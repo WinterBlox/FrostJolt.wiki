@@ -1,7 +1,5 @@
 # Trophy Integration with FrostJolt
 
-* This page is a stub. It's currently unfinished and/or missing information that may be important.
-
 Trophies are what Game Jolt calls **Achievements**. When a trophy is obtained, the achiever receives Game Jolt EXP. Lucky for you, you can also make trophies! This page will go in-depth on how to set up trophies on Game Jolt and in your game.
 
 ## Creating Trophies on Game Jolt
@@ -19,8 +17,6 @@ Click on any of the trophy categories and click 'New Trophy', and fill in the fi
 
 Once you have your trophies set up, go back into GameMaker. This is the fun part!
 
-## Trophy Manipulation Functions
-
 FrostJolt comes with a number of functions to help with integrating trophies:
 * gj_trophies_fetch_all - Fetches the information for every single trophy for a specific game.
 * gj_trophies_fetch_unachieved - Fetches trophies the user hasn't achieved yet.
@@ -29,8 +25,118 @@ FrostJolt comes with a number of functions to help with integrating trophies:
 * gj_trophies_unlock - Unlocks a given trophy.
 * gj_trophies_lock - Re-locks an already unlocked trophy. Useful for resetting trophy data if necessary.
 
-### gj_trophies_fetch_all
+## gj_trophies_fetch_all
 
+### Usage:
+With this function, you can fetch a user's information for every single trophy for your game.
 
+### Parameters/Arguments:
+
+#### Username:
+[Common Arguments >>> Game Jolt Username (username)](https://github.com/WinterBlox/FrostJolt/wiki/Common-Arguments#game-jolt-username-username)
+
+#### Game Token:
+[Common Arguments >>> Game Jolt Game Token (user_token)](https://github.com/WinterBlox/FrostJolt/wiki/Common-Arguments#game-jolt-game-token-user_token)
+
+### Syntax:
+gj_trophies_fetch_unachieved([username], [user_token])
+
+## gj_trophies_fetch_unachieved
+
+### Usage:
+With this function, you can fetch a user's information for every single trophy that they haven't unlocked yet.
+
+### Parameters/Arguments:
+
+#### Username:
+[Common Arguments >>> Game Jolt Username (username)](https://github.com/WinterBlox/FrostJolt/wiki/Common-Arguments#game-jolt-username-username)
+
+#### Game Token:
+[Common Arguments >>> Game Jolt Game Token (user_token)](https://github.com/WinterBlox/FrostJolt/wiki/Common-Arguments#game-jolt-game-token-user_token)
+
+### Syntax:
+gj_trophies_fetch_unachieved([username], [user_token])
+
+## gj_trophies_fetch_achieved
+
+### Usage:
+With this function, you can fetch a user's information for every single trophy that they've unlocked.
+
+### Parameters/Arguments:
+
+#### Username:
+[Common Arguments >>> Game Jolt Username (username)](https://github.com/WinterBlox/FrostJolt/wiki/Common-Arguments#game-jolt-username-username)
+
+#### Game Token:
+[Common Arguments >>> Game Jolt Game Token (user_token)](https://github.com/WinterBlox/FrostJolt/wiki/Common-Arguments#game-jolt-game-token-user_token)
+
+### Syntax:
+gj_trophies_fetch_achieved([username], [user_token])
+
+## gj_trophies_fetch_specific
+
+### Usage:
+With this function, you can fetch a user's information for a specific trophy.
+
+### Parameters/Arguments:
+
+#### Username:
+[Common Arguments >>> Game Jolt Username (username)](https://github.com/WinterBlox/FrostJolt/wiki/Common-Arguments#game-jolt-username-username)
+
+#### Game Token:
+[Common Arguments >>> Game Jolt Game Token (user_token)](https://github.com/WinterBlox/FrostJolt/wiki/Common-Arguments#game-jolt-game-token-user_token)
+
+#### Trophy ID:
+This can be obtained in two ways.
+
+1. On your GameJolt Game's Dashboard, under Game API >>> Trophies
+2. Returned by any of the other 'fetch' functions
+
+### Syntax:
+gj_trophies_fetch_specific([username], [user_token], [trophy_id])
+
+## gj_trophies_unlock
+
+### Usage:
+With this function, you can unlock a trophy for a given user.
+
+### Parameters/Arguments:
+
+#### Username:
+[Common Arguments >>> Game Jolt Username (username)](https://github.com/WinterBlox/FrostJolt/wiki/Common-Arguments#game-jolt-username-username)
+
+#### Game Token:
+[Common Arguments >>> Game Jolt Game Token (user_token)](https://github.com/WinterBlox/FrostJolt/wiki/Common-Arguments#game-jolt-game-token-user_token)
+
+#### Trophy ID:
+This can be obtained in two ways.
+
+1. On your GameJolt Game's Dashboard, under Game API >>> Trophies
+2. Returned by any of the other 'fetch' functions
+
+### Syntax:
+gj_trophies_unlock([username], [user_token], [trophy_id])
+
+## gj_trophies_lock
+
+### Usage:
+With this function, you can lock an already unlocked trophy for a given user.
+
+### Parameters/Arguments:
+
+#### Username:
+[Common Arguments >>> Game Jolt Username (username)](https://github.com/WinterBlox/FrostJolt/wiki/Common-Arguments#game-jolt-username-username)
+
+#### Game Token:
+[Common Arguments >>> Game Jolt Game Token (user_token)](https://github.com/WinterBlox/FrostJolt/wiki/Common-Arguments#game-jolt-game-token-user_token)
+
+#### Trophy ID:
+This can be obtained in two ways.
+
+1. On your GameJolt Game's Dashboard, under Game API >>> Trophies
+2. Returned by any of the other 'fetch' functions
+
+### Syntax:
+gj_trophies_lock([username], [user_token], [trophy_id])
 
 
