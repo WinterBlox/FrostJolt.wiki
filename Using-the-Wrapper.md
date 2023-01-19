@@ -1,5 +1,3 @@
-* Warning: This Wiki Page covers content that is in an alpha/unstable state. It is better to use one of the stable releases until a finished release of it comes out.
-
 FrostJolt's Wrapper is incredibly simple to set up, alongside the Library itself, and only requires a single line of code.
 
 In a create event of whatever object you want to use the library in, paste this line of code:
