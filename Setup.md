@@ -40,7 +40,8 @@ check this DS List.
 2. Remember that DS Lists are Dynamic Resources, so they do NOT destroy themselves at the end of a room or game session. Luckily, FrostJolt comes with a function to
 destroy all Data Structures that it uses. "fj_deinitialize". Run this in the Game End event. This is automatically run at the end of the game for you by the Extension, but for some platforms it may not work as you expect. In this case, you should run this function in the Game End event if you are affected by this issue. See the following from the GameMaker Manual:
 
-> IMPORTANT! All platforms support the Init function call, but not all platforms will perform the Final function call. This is because certain platforms will simply close the app without giving any notice or time for this function to be called. The platforms mostly affected by this are iOS, Android, HTML5, PlayStation and Xbox.
+> [!NOTE]
+> All platforms support the Init function call, but not all platforms will perform the Final function call. This is because certain platforms will simply close the app without giving any notice or time for this function to be called. The platforms mostly affected by this are iOS, Android, HTML5, PlayStation and Xbox.
 
 3. Keep in mind that running fj_deinitialize will destroy the backlog, essentially erasing all of your saved responses! Make sure there's nothing you need for another
 session in that backlog before running this function.
