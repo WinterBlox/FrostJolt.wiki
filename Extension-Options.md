@@ -19,6 +19,11 @@ This is your GameJolt Game's Private Key. It is located under Game API >>> API S
 
 ![](https://i.imgur.com/zZCYIRE.png)
 
+# Popups [IN DEVELOPMENT]
+
+## Enable Popups (Disabled by Default)
+When this is enabled, if you perform an action within FrostJolt such as `gj_user_auth` or `gj_trophy_unlock`, FrostJolt will announce it neatly in the top left of the screen using Pre-made GUI that is customizable.
+
 # Additional Options
 
 ## Log Server Responses
