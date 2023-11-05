@@ -13,7 +13,8 @@ When you get inside that Extension, it should have a number of Extension Options
 
 All of these options control how FrostJolt will behave at runtime and how it will send and log requests and responses. For now, we only need to focus on the first two options: Game ID and Private Key. Both of these are located on your Game's Dashboard under Game API >> API Settings. (Note: All of these options have different tooltips that you can view by hovering over them with your mouse cursor.)
 
-Before we move on, It's important to know that you should NEVER give your private key to anyone! Your game's key is used to validate that API requests are coming from your game. If any third parties get ahold of it, they can send in fake requests pretending to be your game.
+> [!WARNING]
+> It's important to know that you should NEVER give your private key to anyone! Your game's key is used to validate that API requests are coming from your game. If any third parties get ahold of it, they can send in fake requests pretending to be your game.
 
 Copy and paste your Game ID and Private Key into their respective extension options, and you should have something that looks like this:
 
